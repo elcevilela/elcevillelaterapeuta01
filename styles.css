@@ -1,0 +1,1196 @@
+/* ==========================================================================
+   LANDING PAGE — ELCE VILLELA (MASTER TERAPEUTA • TRG)
+   Copy Curta, Direta e Sofisticada
+   Paleta: Off-White Acolhedor, Lilás Suave e Detalhes em Vinho Nobre
+   Tipografia: Playfair Display + Plus Jakarta Sans
+   Foco: Mobile-First, Espaçamento Amplo, Alta Empatia e Conexão Rápida
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. VARIÁVEIS DO DESIGN SYSTEM
+   -------------------------------------------------------------------------- */
+:root {
+  /* Tons Vinho Nobre (Autoridade, elegância feminina, profundidade emocional) */
+  --wine-900: #380E1C;
+  --wine-850: #461223;
+  --wine-800: #57162C;
+  --wine-700: #6D1D38;
+  --wine-600: #882747;
+  --wine-100: #F7EDF1;
+  --wine-50:  #FCF7F9;
+
+  /* Tons Lilás Suave (Leveza, introspecção, acolhimento) */
+  --lilac-900: #372848;
+  --lilac-700: #5E417A;
+  --lilac-500: #8561A8;
+  --lilac-300: #BCA3D6;
+  --lilac-200: #DED0ED;
+  --lilac-100: #EFE7F6;
+  --lilac-50:  #F7F3FB;
+
+  /* Off-White e Fundos Claros */
+  --bg-page: #FAF8F6;
+  --bg-white: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F5F1EB;
+  --border-light: #EBE4DC;
+  --border-subtle: #F0E9E1;
+
+  /* Cores de Texto */
+  --text-dark: #2C221D;
+  --text-body: #4A3E37;
+  --text-muted: #73645B;
+
+  /* Dourado Champanhe (Acentos discretos) */
+  --gold-500: #B89665;
+  --gold-300: #D4C0A1;
+  --gold-100: #F5EFE6;
+
+  /* WhatsApp */
+  --whatsapp-green: #1E7E34;
+  --whatsapp-hover: #176529;
+
+  /* Tipografia */
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Sombras Suaves */
+  --shadow-sm: 0 2px 10px rgba(56, 14, 28, 0.04);
+  --shadow-md: 0 10px 30px rgba(56, 14, 28, 0.06);
+  --shadow-lg: 0 20px 50px rgba(56, 14, 28, 0.08);
+
+  /* Transição */
+  --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* --------------------------------------------------------------------------
+   2. RESET & BASE
+   -------------------------------------------------------------------------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  color: var(--text-body);
+  line-height: 1.68;
+  font-weight: 400;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button, a {
+  font-family: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+/* --------------------------------------------------------------------------
+   3. LAYOUT & CONTAINER
+   -------------------------------------------------------------------------- */
+.container {
+  width: 100%;
+  max-width: 1080px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.narrow-container {
+  max-width: 760px;
+}
+
+.section {
+  padding-top: 5.5rem;
+  padding-bottom: 5.5rem;
+  position: relative;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   4. CABEÇALHO / HEADER
+   -------------------------------------------------------------------------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(250, 248, 246, 0.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 0.85rem 0;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-info {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.brand-name {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--wine-900);
+}
+
+.brand-credential {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.header-tag {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--wine-800);
+  background: var(--lilac-100);
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  border: 1px solid var(--lilac-200);
+}
+
+.tag-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--gold-500);
+}
+
+/* --------------------------------------------------------------------------
+   5. SEÇÃO 1: PRIMEIRA TELA (HERO)
+   -------------------------------------------------------------------------- */
+.hero-section {
+  padding-top: 3.5rem;
+  padding-bottom: 5rem;
+  background: linear-gradient(180deg, var(--bg-page) 0%, var(--lilac-50) 100%);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: start;
+  gap: 3.5rem;
+}
+
+.hero-image-col {
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.hero-text-col {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.hero-photo-wrapper {
+  position: relative;
+  width: 100%;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 6px solid var(--bg-white);
+  background: var(--bg-white);
+  box-sizing: border-box;
+}
+
+.hero-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.hero-photo-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  padding: 0.45rem 1.25rem;
+  border-radius: 9999px;
+  box-shadow: var(--shadow-sm);
+}
+
+.hero-photo-tag span {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--wine-900);
+  text-transform: uppercase;
+}
+
+.hero-photo-bio {
+  width: 100%;
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: 18px;
+  padding: 1.35rem 1.45rem;
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.hero-photo-bio p {
+  font-size: 0.95rem;
+  color: var(--text-body);
+  line-height: 1.65;
+}
+
+.hero-photo-bio p:not(:last-child) {
+  margin-bottom: 0.85rem;
+}
+
+.hero-headline {
+  font-family: var(--font-sans);
+  font-size: clamp(1.3rem, 2.4vw, 1.75rem);
+  line-height: 1.4;
+  color: var(--wine-900);
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.025em;
+}
+
+.hero-body p.body-lead {
+  font-size: 1.125rem;
+  color: var(--text-body);
+  line-height: 1.7;
+  margin-bottom: 0.65rem;
+}
+
+.hero-body p.body-emphasis {
+  font-weight: 600;
+  color: var(--wine-800);
+}
+
+.contrast-triplet {
+  margin: 1.5rem 0;
+  padding: 1.25rem 1.5rem;
+  background: var(--bg-white);
+  border-radius: 14px;
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.triplet-item {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  font-size: 1.05rem;
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+.triplet-dash {
+  color: var(--wine-700);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.hero-callout {
+  margin: 1.75rem 0 2rem 0;
+  padding-left: 1.25rem;
+  border-left: 3px solid var(--gold-500);
+}
+
+.callout-lead {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  color: var(--wine-900);
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.callout-strong {
+  font-size: 1.05rem;
+  color: var(--text-body);
+  line-height: 1.65;
+}
+
+.callout-closing {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  color: var(--wine-800);
+  font-weight: 600;
+  font-style: italic;
+  margin-top: 0.75rem;
+}
+
+.hero-cta-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.btn-microcopy {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.btn-microcopy svg {
+  color: var(--gold-500);
+}
+
+/* --------------------------------------------------------------------------
+   6. BOTÕES
+   -------------------------------------------------------------------------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 1.15rem 1.85rem;
+  border-radius: 14px;
+  border: none;
+  transition: var(--transition);
+  text-align: center;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--wine-700) 0%, var(--wine-850) 100%);
+  color: var(--bg-white);
+  border: 1px solid var(--wine-600);
+  box-shadow: 0 6px 22px rgba(87, 22, 44, 0.28);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--wine-600) 0%, var(--wine-800) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(87, 22, 44, 0.38);
+  color: var(--bg-white);
+}
+
+.btn-large {
+  font-size: 1.1rem;
+  padding: 1.35rem 2.25rem;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 520px;
+}
+
+/* --------------------------------------------------------------------------
+   7. SEÇÃO 2: IDENTIFIQUE-SE
+   -------------------------------------------------------------------------- */
+.section-identify {
+  background-color: var(--bg-white);
+}
+
+.section-kicker {
+  display: inline-block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--wine-700);
+  background-color: var(--wine-50);
+  border: 1px solid var(--wine-100);
+  padding: 0.35rem 0.9rem;
+  border-radius: 9999px;
+  margin-bottom: 1rem;
+}
+
+.section-title-md {
+  font-family: var(--font-serif);
+  font-size: clamp(1.85rem, 3.5vw, 2.35rem);
+  color: var(--wine-900);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  line-height: 1.25;
+}
+
+.section-subtitle {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+}
+
+.checklist-card {
+  margin-top: 2.5rem;
+  background: var(--bg-page);
+  border: 1px solid var(--border-light);
+  border-radius: 20px;
+  padding: 2.25rem 2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.interactive-checklist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.check-item {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  padding: 1.15rem 1.35rem;
+  background: var(--bg-white);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: 14px;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  outline: none;
+}
+
+.check-item:hover {
+  border-color: var(--lilac-300);
+  background: var(--lilac-50);
+  transform: translateX(3px);
+}
+
+.check-item:focus-visible {
+  box-shadow: 0 0 0 3px var(--lilac-300);
+}
+
+/* Estado Selecionado (Imersivo) */
+.check-item.selected {
+  background: #FAF3F7;
+  border-color: var(--wine-700);
+  box-shadow: 0 4px 18px rgba(87, 22, 44, 0.08);
+  transform: translateX(4px);
+}
+
+/* Custom Checkbox */
+.custom-checkbox {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  border: 2px solid var(--lilac-300);
+  background: var(--bg-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.custom-checkbox::after {
+  content: '';
+  width: 6px;
+  height: 12px;
+  border: solid var(--bg-white);
+  border-width: 0 2.5px 2.5px 0;
+  transform: rotate(45deg) scale(0);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  margin-bottom: 2px;
+}
+
+.check-item.selected .custom-checkbox {
+  background-color: var(--wine-700);
+  border-color: var(--wine-700);
+}
+
+.check-item.selected .custom-checkbox::after {
+  transform: rotate(45deg) scale(1);
+}
+
+.check-text {
+  font-size: 1.05rem;
+  color: var(--text-dark);
+  font-weight: 500;
+  line-height: 1.45;
+  transition: color 0.2s ease, font-weight 0.2s ease;
+}
+
+.check-item.selected .check-text {
+  color: var(--wine-900);
+  font-weight: 600;
+}
+
+/* Feedback Dinâmico / Contador Imersivo */
+.checklist-live-feedback {
+  margin-top: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--bg-white);
+  border-radius: 14px;
+  border: 1px solid var(--lilac-200);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  animation: fadeInFeedback 0.35s ease forwards;
+}
+
+@keyframes fadeInFeedback {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.feedback-badge {
+  display: inline-flex;
+}
+
+.feedback-count {
+  display: inline-block;
+  background: var(--wine-50);
+  border: 1px solid var(--wine-100);
+  color: var(--wine-800);
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.25rem 0.85rem;
+  border-radius: 9999px;
+  letter-spacing: 0.02em;
+}
+
+.feedback-message {
+  font-size: 0.98rem;
+  color: var(--wine-900);
+  font-weight: 500;
+  line-height: 1.5;
+  max-width: 580px;
+}
+
+/* Caixa de Pergunta Reflexiva com Fonte Maior */
+.reflection-box {
+  margin-top: 3.5rem;
+  padding: 3rem 2rem;
+  background: linear-gradient(180deg, var(--lilac-50) 0%, var(--bg-page) 100%);
+  border-radius: 20px;
+  border: 1px solid var(--lilac-200);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reflection-box.highlighted {
+  border-color: var(--wine-600);
+  box-shadow: 0 12px 35px rgba(87, 22, 44, 0.1);
+  background: linear-gradient(180deg, #FBF6FA 0%, var(--bg-page) 100%);
+  transform: translateY(-2px);
+}
+
+.reflection-prompt {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold-500);
+  margin-bottom: 1rem;
+}
+
+.reflection-big-question {
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+  color: var(--wine-900);
+  line-height: 1.35;
+  font-weight: 600;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+/* --------------------------------------------------------------------------
+   8. SEÇÃO 3: TALVEZ EXISTA UMA EXPLICAÇÃO
+   -------------------------------------------------------------------------- */
+.section-explanation {
+  background-color: var(--bg-page);
+}
+
+.explanation-card {
+  background: var(--bg-white);
+  border-radius: 20px;
+  border: 1px solid var(--border-light);
+  padding: 3.5rem 3rem;
+  box-shadow: var(--shadow-card);
+}
+
+.explanation-text-block p.explain-p {
+  font-size: 1.15rem;
+  color: var(--text-body);
+  line-height: 1.75;
+  margin-bottom: 1.15rem;
+}
+
+.explanation-text-block p.rational-p {
+  font-weight: 500;
+  color: var(--text-dark);
+  margin-top: 1.5rem;
+}
+
+.emotional-state-highlight {
+  margin: 1.75rem 0 2.25rem 0;
+  padding: 1.5rem 2rem;
+  background: var(--wine-50);
+  border-left: 4px solid var(--wine-700);
+  border-radius: 0 14px 14px 0;
+}
+
+.emotional-state-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2.5vw, 1.7rem);
+  color: var(--wine-900);
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.key-distinction-box {
+  margin-top: 2.25rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.key-distinction-text {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--wine-800);
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.55;
+}
+
+/* --------------------------------------------------------------------------
+   9. SEÇÃO 4: É AQUI QUE A TERAPIA ENTRA
+   -------------------------------------------------------------------------- */
+.section-therapy {
+  background-color: var(--bg-white);
+}
+
+.therapy-card {
+  text-align: center;
+}
+
+.therapy-body p {
+  font-size: 1.125rem;
+  color: var(--text-body);
+  line-height: 1.75;
+  margin-bottom: 1.15rem;
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.therapy-clarification {
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: var(--lilac-50);
+  border-radius: 14px;
+  border: 1px solid var(--lilac-200);
+  max-width: 640px;
+}
+
+.therapy-clarification p {
+  font-size: 1.05rem;
+  color: var(--wine-800);
+  font-weight: 500;
+  margin-bottom: 0.35rem;
+}
+
+.therapy-clarification p:last-child {
+  font-weight: 600;
+  color: var(--wine-900);
+  margin-bottom: 0;
+}
+
+.therapy-insight-banner {
+  margin-top: 3rem;
+  padding: 2.5rem 2rem;
+  background: linear-gradient(135deg, var(--bg-page) 0%, var(--lilac-50) 100%);
+  border: 1px solid var(--lilac-200);
+  border-radius: 18px;
+}
+
+.insight-line-1 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+  color: var(--wine-900);
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+}
+
+.insight-line-2 {
+  font-size: 1.15rem;
+  color: var(--wine-700);
+  font-weight: 600;
+  margin-bottom: 0 !important;
+}
+
+/* --------------------------------------------------------------------------
+   10. SEÇÃO 5: RELATOS DE CLIENTES
+   -------------------------------------------------------------------------- */
+.section-testimonials {
+  background-color: var(--bg-page);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.testimonials-showcase {
+  margin-top: 2.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.testimonials-videos-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  max-width: 960px;
+  margin: 0 auto;
+  width: 100%;
+  align-items: flex-start;
+}
+
+.testimonial-video-card {
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: 20px;
+  padding: 0.9rem;
+  box-shadow: var(--shadow-md);
+  flex: 0 1 calc((100% - 3rem) / 3);
+  min-width: 240px;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  transition: var(--transition);
+}
+
+.testimonial-video-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--lilac-300);
+}
+
+.testimonial-video-frame {
+  border-radius: 14px;
+  overflow: hidden;
+  background: #1C0A12;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  box-shadow: var(--shadow-sm);
+}
+
+.testimonial-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.testimonial-video-caption {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--wine-800);
+  padding: 0.15rem 0.5rem;
+  text-align: center;
+}
+
+.caption-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--gold-500);
+  flex-shrink: 0;
+}
+
+.testimonials-prints-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  max-width: 760px;
+  margin: 0 auto;
+  width: 100%;
+  align-items: start;
+}
+
+.testimonial-print-card {
+  background: var(--bg-white);
+  border: 1px solid var(--lilac-200);
+  border-radius: 20px;
+  padding: 0.65rem;
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.testimonial-print-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--lilac-300);
+}
+
+.testimonial-print-img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  display: block;
+}
+
+/* --------------------------------------------------------------------------
+   11. SEÇÃO 6: CHAMADA FINAL
+   -------------------------------------------------------------------------- */
+.section-final-cta {
+  background: linear-gradient(180deg, var(--bg-page) 0%, var(--lilac-50) 100%);
+  border-top: 1px solid var(--border-subtle);
+  padding-bottom: 6rem;
+}
+
+.final-card {
+  background: var(--bg-white);
+  border: 1.5px solid var(--lilac-200);
+  border-radius: 24px;
+  padding: 4rem 2.5rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.final-flourish {
+  font-size: 1.5rem;
+  color: var(--gold-500);
+  margin-bottom: 1.25rem;
+}
+
+.final-headline {
+  font-family: var(--font-serif);
+  font-size: clamp(1.85rem, 3.6vw, 2.5rem);
+  color: var(--wine-900);
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+.final-subheadline {
+  font-family: var(--font-serif);
+  font-size: clamp(1.4rem, 2.8vw, 1.85rem);
+  color: var(--wine-700);
+  line-height: 1.35;
+  margin-bottom: 1.75rem;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.final-lead {
+  font-size: 1.15rem;
+  color: var(--text-body);
+  margin-bottom: 2.25rem;
+}
+
+.final-cta-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.direct-number {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.direct-number strong {
+  color: var(--wine-800);
+}
+
+.therapist-signature-block {
+  margin-top: 3.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.sig-name {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  color: var(--wine-900);
+}
+
+.sig-title {
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+.sig-citrg {
+  font-size: 0.825rem;
+  color: var(--text-muted);
+}
+
+/* --------------------------------------------------------------------------
+   11. RODAPÉ / FOOTER
+   -------------------------------------------------------------------------- */
+.site-footer {
+  background: var(--wine-900);
+  color: var(--lilac-100);
+  padding: 3rem 0;
+  font-size: 0.875rem;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.25rem;
+}
+
+.footer-name {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  color: var(--bg-white);
+  display: block;
+}
+
+.footer-sub {
+  color: var(--lilac-200);
+  font-size: 0.825rem;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-links a {
+  color: var(--gold-300);
+}
+
+.footer-links a:hover {
+  color: var(--bg-white);
+  text-decoration: underline;
+}
+
+.footer-rights {
+  font-size: 0.775rem;
+  color: var(--lilac-300);
+}
+
+/* --------------------------------------------------------------------------
+   12. MODAL DE PRIVACIDADE
+   -------------------------------------------------------------------------- */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(44, 14, 28, 0.55);
+  backdrop-filter: blur(4px);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.modal-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-dialog {
+  background: var(--bg-white);
+  border-radius: 18px;
+  max-width: 500px;
+  width: 100%;
+  padding: 2rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.modal-header h3 {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--wine-900);
+}
+
+.btn-close-modal {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.modal-body p {
+  font-size: 0.95rem;
+  color: var(--text-body);
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
+
+.modal-footer {
+  margin-top: 1.5rem;
+  text-align: right;
+}
+
+.btn-modal-close {
+  background: var(--lilac-100);
+  color: var(--wine-900);
+  padding: 0.5rem 1.25rem;
+  border-radius: 8px;
+  font-weight: 600;
+  border: 1px solid var(--lilac-200);
+}
+
+/* --------------------------------------------------------------------------
+   13. RESPONSIVIDADE (MOBILE-FIRST POLISH)
+   -------------------------------------------------------------------------- */
+@media (max-width: 960px) {
+  .hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.75rem;
+    text-align: center;
+  }
+
+  .hero-image-col {
+    order: 1; /* A foto e apresentação da terapeuta vêm PRIMEIRO no celular/tablet */
+    width: 100%;
+    max-width: 340px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.9rem;
+  }
+
+  .hero-text-col {
+    order: 2; /* O texto e a headline vêm DEPOIS */
+    width: 100%;
+  }
+
+  .hero-photo-wrapper {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .hero-photo-bio {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    padding: 1.35rem 1.25rem;
+  }
+
+  .hero-callout {
+    border-left: none;
+    border-top: 2px solid var(--gold-500);
+    padding-left: 0;
+    padding-top: 1rem;
+  }
+
+  .hero-cta-box {
+    align-items: center;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .checklist-card {
+    padding: 1.5rem 1.15rem;
+  }
+
+  .explanation-card {
+    padding: 2.25rem 1.5rem;
+  }
+
+  .final-card {
+    padding: 2.75rem 1.5rem;
+  }
+
+  .testimonials-videos-grid {
+    max-width: 680px;
+  }
+
+  .testimonial-video-card {
+    flex: 0 1 calc((100% - 1.5rem) / 2);
+    min-width: 220px;
+    max-width: 320px;
+  }
+}
+
+@media (max-width: 640px) {
+  .testimonials-videos-grid {
+    flex-direction: column;
+    align-items: center;
+    max-width: 340px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .testimonial-video-card {
+    padding: 0.85rem;
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .testimonials-prints-grid {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}

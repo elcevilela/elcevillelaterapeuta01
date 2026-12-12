@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elce Villela | Terapia de Reprocessamento Generativo (TRG)</title>
+  <meta name="description" content="Por fora, sua vida funciona. Mas por dentro, você consegue descansar? Compreenda seus padrões emocionais com a Terapia de Reprocessamento Generativo.">
+  
+  <!-- Fontes do Google: Playfair Display (editorial/sofisticada) + Plus Jakarta Sans (limpa/humana) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Estilos da Landing Page -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Configuração Central -->
+  <script src="config.js"></script>
+</head>
+<body>
+
+  <!-- =========================================================================
+       TOPO / CABEÇALHO MINIMALISTA
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container header-container">
+      <div class="brand-info">
+        <span class="brand-name">Elce Villela</span>
+        <span class="brand-credential">Master Terapeuta • CITRG nº 02.459</span>
+      </div>
+      <div class="header-tag">
+        <span class="tag-dot"></span>
+        <span>Atendimento Online</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =========================================================================
+         1. PRIMEIRA TELA
+         ========================================================================= -->
+    <section class="section hero-section" id="inicio">
+      <div class="container hero-container">
+        
+        <!-- Coluna da Foto e Apresentação da Terapeuta (Aparece primeiro no Mobile/Tablet e à esquerda no Desktop) -->
+        <div class="hero-image-col">
+          <div class="hero-photo-wrapper">
+            <img src="assets/elce-villela.jpg" alt="Elce Villela - Terapeuta TRG" class="hero-photo" width="420" height="520" loading="eager">
+            <div class="photo-glow"></div>
+          </div>
+          <div class="hero-photo-tag">
+            <span>ELCE VILLELA - TERAPEUTA TRG</span>
+          </div>
+          <div class="hero-photo-bio">
+            <p>
+              Elce Villela é Master Terapeuta, registrada no CITRG sob o nº 02.459, com atuação em Terapia de Reprocessamento Generativo e conhecimento em leitura corporal e comportamental.
+            </p>
+            <p>
+              Seu trabalho é voltado para pessoas que desejam compreender e trabalhar padrões emocionais, pensamentos e comportamentos que continuam interferindo na vida presente, de forma individualizada, acolhedora e direcionada.
+            </p>
+          </div>
+        </div>
+
+        <!-- Coluna de Texto -->
+        <div class="hero-text-col">
+          <h1 class="hero-headline">
+            VOCÊ JÁ PERCEBEU QUE TEM COISAS BOAS NA SUA VIDA… MAS NÃO CONSEGUE SENTIR QUE ESTÁ TUDO BEM?
+          </h1>
+
+          <div class="hero-body">
+            <p class="body-lead">
+              Você conquista, tem pessoas ao seu lado, trabalha, realiza…
+            </p>
+            <p class="body-lead body-emphasis">
+              Mas por dentro continua aquela inquietação.
+            </p>
+
+            <div class="contrast-triplet">
+              <div class="triplet-item">
+                <span class="triplet-dash">—</span>
+                <span>Parece que falta alguma coisa.</span>
+              </div>
+              <div class="triplet-item">
+                <span class="triplet-dash">—</span>
+                <span>Que você precisa fazer mais, conquistar mais, resolver mais.</span>
+              </div>
+            </div>
+
+            <div class="hero-callout">
+              <p class="callout-lead">E talvez o problema não esteja na sua vida lá fora.</p>
+              <p class="callout-strong">Talvez esteja na forma como o seu emocional aprendeu a viver: sempre em alerta, sempre buscando o próximo problema.</p>
+              <p class="callout-closing">Por isso, às vezes, não precisamos de mais conquistas.</p>
+            </div>
+          </div>
+
+          <div class="hero-cta-box">
+            <a href="#" class="btn btn-primary js-whatsapp-btn" id="btn-hero-whatsapp">
+              <span>QUERO ENTENDER O QUE ESTÁ ACONTECENDO COMIGO</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <span class="btn-microcopy">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+              </svg>
+              Conversa direta e sigilosa no WhatsApp
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         2. IDENTIFIQUE-SE
+         ========================================================================= -->
+    <section class="section section-identify" id="identificacao">
+      <div class="container narrow-container">
+        
+        <div class="section-heading text-center">
+          <span class="section-kicker">Identificação</span>
+          <h3 class="section-title-md">Isso acontece com você?</h3>
+          <p class="section-subtitle">Toque nas situações que fazem parte da sua rotina:</p>
+        </div>
+
+        <div class="checklist-card">
+          <ul class="interactive-checklist" id="checklist-situations">
+            <li class="check-item" role="checkbox" aria-checked="false" tabindex="0" data-text="Sente que nunca faz o suficiente?">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="check-text">Sente que nunca faz o suficiente?</span>
+            </li>
+            <li class="check-item" role="checkbox" aria-checked="false" tabindex="0" data-text="Tem dificuldade de descansar sem culpa?">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="check-text">Tem dificuldade de descansar sem culpa?</span>
+            </li>
+            <li class="check-item" role="checkbox" aria-checked="false" tabindex="0" data-text="Está sempre pensando no próximo problema?">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="check-text">Está sempre pensando no próximo problema?</span>
+            </li>
+            <li class="check-item" role="checkbox" aria-checked="false" tabindex="0" data-text="Sente necessidade de provar seu valor?">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="check-text">Sente necessidade de provar seu valor?</span>
+            </li>
+            <li class="check-item" role="checkbox" aria-checked="false" tabindex="0" data-text="Mesmo quando tudo está bem, sua mente procura algo para se preocupar?">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="check-text">Mesmo quando tudo está bem, sua mente procura algo para se preocupar?</span>
+            </li>
+            <li class="check-item" role="checkbox" aria-checked="false" tabindex="0" data-text="Conquista alguma coisa e rapidamente já está pensando na próxima?">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="check-text">Conquista alguma coisa e rapidamente já está pensando na próxima?</span>
+            </li>
+            <li class="check-item" role="checkbox" aria-checked="false" tabindex="0" data-text="Cobra muito de si mesmo?">
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span class="check-text">Cobra muito de si mesmo?</span>
+            </li>
+          </ul>
+
+          <!-- Feedback dinâmico e imersivo -->
+          <div class="checklist-live-feedback" id="checklist-feedback" style="display: none;">
+            <div class="feedback-badge">
+              <span class="feedback-count" id="feedback-counter">0 selecionadas</span>
+            </div>
+            <p class="feedback-message" id="feedback-text">
+              Reconhecer esses padrões é o primeiro passo para não precisar mais carregar tudo sozinho(a).
+            </p>
+          </div>
+        </div>
+
+        <div class="reflection-box text-center">
+          <span class="reflection-prompt">Então faça uma pergunta a si mesmo:</span>
+          <h2 class="reflection-big-question">
+            Se a sua vida está dando certo, por que o seu interior ainda não consegue sentir que está tudo bem?
+          </h2>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. TALVEZ EXISTA UMA EXPLICAÇÃO
+         ========================================================================= -->
+    <section class="section section-explanation" id="explicacao">
+      <div class="container narrow-container">
+        
+        <div class="explanation-card">
+          <div class="explanation-text-block">
+            <p class="explain-p">
+              Nem sempre é falta de força, disciplina ou gratidão.
+            </p>
+            <p class="explain-p">
+              Algumas experiências e padrões emocionais podem continuar influenciando a maneira como você pensa, reage e se posiciona hoje.
+            </p>
+            <p class="explain-p rational-p">
+              Por isso você pode saber racionalmente que está tudo bem...
+            </p>
+          </div>
+
+          <div class="emotional-state-highlight">
+            <h3 class="emotional-state-title">
+              e emocionalmente a amígdala cerebral continua em estado de alerta, gerando medo, cobrança e inquietação.
+            </h3>
+          </div>
+
+          <div class="key-distinction-box text-center">
+            <p class="key-distinction-text">
+              Existe uma diferença entre saber que está tudo bem e conseguir sentir que está tudo bem.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. É AQUI QUE A TERAPIA ENTRA
+         ========================================================================= -->
+    <section class="section section-therapy" id="terapia">
+      <div class="container narrow-container">
+        
+        <div class="therapy-card">
+          <span class="section-kicker">O Caminho</span>
+          <h2 class="section-title-md">É aqui que a terapia entra</h2>
+
+          <div class="therapy-body">
+            <p>
+              A terapia ajuda a identificar e trabalhar padrões emocionais que continuam interferindo no presente.
+            </p>
+            <p>
+              No acompanhamento com a <strong>Terapia de Reprocessamento Generativo — TRG</strong>, buscamos compreender o que está por trás de determinadas reações, pensamentos e comportamentos.
+            </p>
+
+            <div class="therapy-clarification">
+              <p>Não é apenas falar sobre problemas.</p>
+              <p>É olhar para aquilo que ainda exerce influência sobre a sua vida hoje.</p>
+            </div>
+
+            <div class="therapy-insight-banner">
+              <h3 class="insight-line-1">Você não precisa fazer mais para começar a se sentir melhor.</h3>
+              <p class="insight-line-2">Talvez precise compreender o que está acontecendo dentro de você.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. RELATOS DE CLIENTES
+         ========================================================================= -->
+    <section class="section section-testimonials" id="relatos">
+      <div class="container">
+
+        <div class="section-heading text-center">
+          <span class="section-kicker">Relatos de Clientes</span>
+          <h2 class="section-title-md">Histórias reais de quem já vivenciou esse processo</h2>
+          <p class="section-subtitle">
+            Veja o que algumas pessoas compartilharam após iniciarem o acompanhamento com a TRG.
+          </p>
+        </div>
+
+        <div class="testimonials-showcase">
+          <!-- Relatos em Vídeo -->
+          <div class="testimonials-videos-grid">
+            <div class="testimonial-video-card">
+              <div class="testimonial-video-frame">
+                <video
+                  class="testimonial-video"
+                  controls
+                  playsinline
+                  preload="metadata"
+                  aria-label="Relato em vídeo 1 de cliente sobre o acompanhamento terapêutico com Elce Villela">
+                  <source src="assets/depoimento-video.mp4?v=3" type="video/mp4">
+                  Seu navegador não suporta a reprodução de vídeo.
+                </video>
+              </div>
+              <div class="testimonial-video-caption">
+                <span class="caption-dot" aria-hidden="true"></span>
+                <span>Relato em vídeo 1</span>
+              </div>
+            </div>
+
+            <div class="testimonial-video-card">
+              <div class="testimonial-video-frame">
+                <video
+                  class="testimonial-video"
+                  controls
+                  playsinline
+                  preload="metadata"
+                  aria-label="Relato em vídeo 2 de cliente sobre o acompanhamento terapêutico com Elce Villela">
+                  <source src="assets/depoimento-video-2.mp4?v=3" type="video/mp4">
+                  Seu navegador não suporta a reprodução de vídeo.
+                </video>
+              </div>
+              <div class="testimonial-video-caption">
+                <span class="caption-dot" aria-hidden="true"></span>
+                <span>Relato em vídeo 2</span>
+              </div>
+            </div>
+
+            <div class="testimonial-video-card">
+              <div class="testimonial-video-frame">
+                <video
+                  class="testimonial-video"
+                  controls
+                  playsinline
+                  preload="metadata"
+                  aria-label="Relato em vídeo 3 de cliente sobre o acompanhamento terapêutico com Elce Villela">
+                  <source src="assets/depoimento-video-3.mp4?v=3" type="video/mp4">
+                  Seu navegador não suporta a reprodução de vídeo.
+                </video>
+              </div>
+              <div class="testimonial-video-caption">
+                <span class="caption-dot" aria-hidden="true"></span>
+                <span>Relato em vídeo 3</span>
+              </div>
+            </div>
+
+            <div class="testimonial-video-card">
+              <div class="testimonial-video-frame">
+                <video
+                  class="testimonial-video"
+                  controls
+                  playsinline
+                  preload="metadata"
+                  aria-label="Relato em vídeo 4 de cliente sobre o acompanhamento terapêutico com Elce Villela">
+                  <source src="assets/depoimento-video-4.mp4" type="video/mp4">
+                  Seu navegador não suporta a reprodução de vídeo.
+                </video>
+              </div>
+              <div class="testimonial-video-caption">
+                <span class="caption-dot" aria-hidden="true"></span>
+                <span>Relato em vídeo 4</span>
+              </div>
+            </div>
+
+            <div class="testimonial-video-card">
+              <div class="testimonial-video-frame">
+                <video
+                  class="testimonial-video"
+                  controls
+                  playsinline
+                  preload="metadata"
+                  aria-label="Relato em vídeo 5 de cliente sobre o acompanhamento terapêutico com Elce Villela">
+                  <source src="assets/depoimento-video-5.mp4" type="video/mp4">
+                  Seu navegador não suporta a reprodução de vídeo.
+                </video>
+              </div>
+              <div class="testimonial-video-caption">
+                <span class="caption-dot" aria-hidden="true"></span>
+                <span>Relato em vídeo 5</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Relatos em Mensagem (WhatsApp) -->
+          <div class="testimonials-prints-grid">
+            <figure class="testimonial-print-card">
+              <img
+                src="assets/depoimento-1.jpg"
+                alt="Mensagem de agradecimento de cliente destacando a compreensão e o controle das emoções com a terapia TRG"
+                class="testimonial-print-img"
+                loading="lazy">
+            </figure>
+
+            <figure class="testimonial-print-card">
+              <img
+                src="assets/depoimento-2.jpg"
+                alt="Mensagem de cliente compartilhando melhora na organização emocional e no dia a dia após a terapia com Elce Villela"
+                class="testimonial-print-img"
+                loading="lazy">
+            </figure>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         6. CHAMADA FINAL
+         ========================================================================= -->
+    <section class="section section-final-cta" id="contato">
+      <div class="container narrow-container text-center">
+        
+        <div class="final-card">
+          <div class="final-flourish">✦</div>
+
+          <h2 class="final-headline">
+            Você sai do estado de defesa quando muda o seu posicionamento.
+          </h2>
+
+          <h3 class="final-subheadline">
+            Talvez precise mudar a forma como está vivendo tudo isso por dentro.
+          </h3>
+
+          <p class="final-lead">
+            Se você se identificou com essas situações, podemos conversar.
+          </p>
+
+          <div class="final-cta-wrapper">
+            <a href="#" class="btn btn-primary btn-large js-whatsapp-btn" id="btn-final-whatsapp">
+              <span>QUERO ENTENDER MELHOR MINHAS EMOÇÕES</span>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-5.705 1.658zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+              </svg>
+            </a>
+            <span class="direct-number">WhatsApp direto: <strong>+55 33 9733-6847</strong></span>
+          </div>
+
+          <div class="therapist-signature-block">
+            <strong class="sig-name">Elce Villela</strong>
+            <span class="sig-title">Master Terapeuta</span>
+            <span class="sig-citrg">CITRG nº 02.459</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       RODAPÉ SUTIL
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-info">
+        <span class="footer-name">Elce Villela</span>
+        <span class="footer-sub">Atendimento Terapêutico Online • Sigilo Ético Profissional</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://www.instagram.com/elcevillelaterapeuta/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="#" class="trigger-open-privacy">Privacidade & Sigilo</a>
+      </div>
+
+      <p class="footer-rights">
+        © 2026 Elce Villela. Todos os direitos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       MODAL DE PRIVACIDADE & SIGILO
+       ========================================================================= -->
+  <div id="privacy-modal" class="modal-backdrop" aria-hidden="true" role="dialog">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3>Privacidade & Sigilo Profissional</h3>
+        <button type="button" class="btn-close-modal trigger-close-privacy" aria-label="Fechar">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Sigilo Terapêutico</strong></p>
+        <p>Todas as sessões e mensagens trocadas estão protegidas por rigoroso sigilo profissional, conforme as diretrizes do CITRG.</p>
+        <p><strong>Contato Direto</strong></p>
+        <p>Os dados de contato fornecidos são utilizados unicamente para o esclarecimento inicial e agendamento pelo WhatsApp.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn-modal-close trigger-close-privacy">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script da Página -->
+  <script src="script.js"></script>
+</body>
+</html>
